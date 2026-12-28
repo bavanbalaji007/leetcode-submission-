@@ -10,11 +10,12 @@ class Solution {
         }
         Collections.sort(arr);
         StringBuilder sb=new StringBuilder();
+        int i=0;
         for(char ch:s.toCharArray()){
             if(!isV(ch)) sb.append(ch);
             else{
-                sb.append(arr.get(0));
-                arr.remove(0);
+                sb.append(arr.get(i++));
+                
             }
         }
         return sb.toString();
